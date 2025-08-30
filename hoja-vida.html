@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Hoja de Vida</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Registro de Hoja de Vida</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="procesos.html">Registrar Proceso</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <label>Nombre completo:</label>
+                <input type="text" name="nombre" required>
+
+                <label>Correo electrónico:</label>
+                <input type="email" name="correo" required>
+
+                <label>Teléfono:</label>
+                <input type="tel" name="telefono" required>
+
+                <label>Estudios:</label>
+                <textarea name="estudios" required></textarea>
+
+                <label>Experiencia:</label>
+                <textarea name="experiencia" required></textarea>
+
+                <label>Adjuntar hoja de vida (PDF):</label>
+                <input type="file" accept=".pdf">
+
+                <button type="submit">Enviar Hoja de Vida</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Te Apoyamos SAS</p>
+    </footer>
+</body>
+</html>
