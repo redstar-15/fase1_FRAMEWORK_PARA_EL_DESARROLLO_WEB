@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Procesos Legales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Registro de Procesos Legales</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="hoja-vida.html">Registrar Hoja de Vida</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <label>Nombre del Cliente:</label>
+                <input type="text" name="cliente" required>
+
+                <label>Identificación:</label>
+                <input type="text" name="identificacion" required>
+
+                <label>Contacto:</label>
+                <input type="tel" name="contacto" required>
+
+                <label>Tipo de Proceso:</label>
+                <select name="tipo" required>
+                    <option value="">Seleccione...</option>
+                    <option value="civil">Civil</option>
+                    <option value="laboral">Laboral</option>
+                    <option value="penal">Penal</option>
+                    <option value="comercial">Comercial</option>
+                </select>
+
+                <label>Avances del Proceso:</label>
+                <textarea name="avances" required></textarea>
+
+                <label>Profesional a Cargo:</label>
+                <input type="text" name="profesional" required>
+
+                <button type="submit">Registrar Proceso</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Te Apoyamos SAS</p>
+    </footer>
+</body>
+</html>
